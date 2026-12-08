@@ -1,8 +1,6 @@
-
 #EXTM3U
 
 #EXTINF:-1 tvg-id="sintonia-tv" tvg-name="Sintonía TV" tvg-chno="1" group-title="TV Regional",Sintonía TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://stream-cdn-iad3.vaughnsoft.net/play/live_sintonia.flv
 
 #EXTINF:-1 tvg-id="sintonia-fullhd" tvg-name="Sintonía TV Full HD" tvg-chno="2" group-title="TV Regional",Sintonía TV Full HD
